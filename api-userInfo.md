@@ -13,3 +13,5 @@ GET
     "success": true,
     "msg": "Welcome skp!"
 }
+
+![userinfo](https://user-images.githubusercontent.com/19606332/44581204-68466680-a7ba-11e8-9d81-7931207f524f.JPG)
